@@ -2,10 +2,10 @@ import Link from "next/link";
 
 export const DeployButton = () => (
   <Link
-    href={`https://vercel.com/new/clone?project-name=Vercel+x+Groq+Chatbot&repository-name=ai-sdk-starter-groq&repository-url=https%3A%2F%2Fgithub.com%2Fvercel-labs%2Fai-sdk-starter-groq&demo-title=Vercel+x+Groq+Chatbot&demo-url=https%3A%2F%2Fai-sdk-starter-groq.labs.vercel.dev%2F&demo-description=A+simple+chatbot+application+built+with+Next.js+that+uses+Groq+via+the+AI+SDK+and+the+Vercel+Marketplace&products=%5B%7B%22type%22%3A%22integration%22%2C%22protocol%22%3A%22ai%22%2C%22productSlug%22%3A%22api-key%22%2C%22integrationSlug%22%3A%22groq%22%7D%5D`}
+    href="https://github.com/hesapradana/hesa-ai"
     target="_blank"
     rel="noopener noreferrer"
-    className="inline-flex items-center gap-2 ml-2 bg-black text-white text-sm px-3 py-1.5 rounded-md hover:bg-zinc-900 dark:bg-white dark:text-black dark:hover:bg-zinc-100"
+    className="inline-flex items-center gap-2 ml-2 bg-primary text-primary-foreground text-sm px-3 py-1.5 rounded-md hover:bg-primary/90 transition-colors"
   >
     <svg
       data-testid="geist-icon"
@@ -18,10 +18,10 @@ export const DeployButton = () => (
       <path
         fillRule="evenodd"
         clipRule="evenodd"
-        d="M8 1L16 15H0L8 1Z"
+        d="M12 2C12 1.44772 11.5523 1 11 1H5C4.44772 1 4 1.44772 4 2V14C4 14.5523 4.44772 15 5 15H11C11.5523 15 12 14.5523 12 14V2ZM9.5 13C9.5 13.2761 9.27614 13.5 9 13.5H7C6.72386 13.5 6.5 13.2761 6.5 13C6.5 12.7239 6.72386 12.5 7 12.5H9C9.27614 12.5 9.5 12.7239 9.5 13Z"
         fill="currentColor"
       />
     </svg>
-    Deploy
+    GitHub
   </Link>
 );

@@ -1,5 +1,6 @@
 import { model, modelID } from "@/ai/providers";
 import { weatherTool } from "@/ai/tools";
+import { SYSTEM_PROMPT_BASE } from "@/ai/prompts/identity";
 import { convertToModelMessages, stepCountIs, streamText, UIMessage } from "ai";
 
 // Allow streaming responses up to 30 seconds
@@ -11,11 +12,12 @@ export async function POST(req: Request) {
     selectedModel,
   }: { messages: UIMessage[]; selectedModel: modelID } = await req.json();
 
+  // Use Hesa.AI identity system prompt for all interactions
   const result = streamText({
     model: model.languageModel(selectedModel),
-    system: "You are a helpful assistant.",
+    system: SYSTEM_PROMPT_BASE,
     messages: convertToModelMessages(messages),
-    stopWhen: stepCountIs(5), // enable multi-step agentic flow
+    stopWhen: stepCountIs(5),
     tools: {
       getWeather: weatherTool,
     },

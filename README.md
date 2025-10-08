@@ -1,53 +1,47 @@
-<a href="https://ai-sdk-starter-groq.vercel.app">
-  <h1 align="center">Vercel x Groq Chatbot</h1>
+<a href="https://hesa.ai">
+  <h1 align="center">Hesa.AI</h1>
 </a>
 
 <p align="center">
-  An open-source AI chatbot app template built with Next.js, the AI SDK by Vercel, and Groq.
+  A powerful AI chatbot built with Next.js, AI SDK, and Groq for lightning-fast responses.
 </p>
 
 <p align="center">
   <a href="#features"><strong>Features</strong></a> ·
-  <a href="#deploy-your-own"><strong>Deploy Your Own</strong></a> ·
-  <a href="#running-locally"><strong>Running Locally</strong></a> ·
-  <a href="#authors"><strong>Authors</strong></a>
+  <a href="#running-locally"><strong>Running Locally</strong></a>
 </p>
 <br/>
 
 ## Features
 
-- Streaming text responses powered by the [AI SDK by Vercel](https://sdk.vercel.ai/docs), allowing multiple AI providers to be used interchangeably with just a few lines of code.
-- Built-in tool integration for extending AI capabilities (demonstrated with a weather tool example).
-- Reasoning model support.
-- [shadcn/ui](https://ui.shadcn.com/) components for a modern, responsive UI powered by [Tailwind CSS](https://tailwindcss.com).
-- Built with the latest [Next.js](https://nextjs.org) App Router.
-
-## Deploy Your Own
-
-You can deploy your own version to Vercel by clicking the button below:
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?project-name=Vercel+x+Groq+Chatbot&repository-name=ai-sdk-starter-groq&repository-url=https%3A%2F%2Fgithub.com%2Fvercel-labs%2Fai-sdk-starter-groq&demo-title=Vercel+x+Groq+Chatbot&demo-url=https%3A%2F%2Fai-sdk-starter-groq.labs.vercel.dev%2F&demo-description=A+simple+chatbot+application+built+with+Next.js+that+uses+Groq+via+the+AI+SDK+and+the+Vercel+Marketplace&products=%5B%7B%22type%22%3A%22integration%22%2C%22protocol%22%3A%22ai%22%2C%22productSlug%22%3A%22api-key%22%2C%22integrationSlug%22%3A%22groq%22%7D%5D)
+- ⚡ **Lightning Fast**: Powered by [Groq](https://groq.com) for ultra-fast AI responses
+- 🎨 **Multiple Themes**: Choose from 6 stunning color themes (Vercel, Claude, Supabase, Twitter, Violet, Sunset)
+- 🌓 **Dark Mode**: Full support for light, dark, and system theme preferences
+- 🤖 **AI SDK**: Built with [Vercel AI SDK](https://sdk.vercel.ai/docs) for seamless AI integration
+- 🛠️ **Tool Support**: Built-in tool integration for extending AI capabilities
+- 🧠 **Reasoning Models**: Support for advanced reasoning models
+- 💎 **Modern UI**: Beautiful components with [shadcn/ui](https://ui.shadcn.com/) and [Tailwind CSS](https://tailwindcss.com)
+- ⚛️ **Next.js 15**: Built with the latest Next.js App Router
 
 ## Running Locally
 
 1. Clone the repository and install dependencies:
 
    ```bash
+   pnpm install
+   # or
    npm install
    # or
    yarn install
-   # or
-   pnpm install
    ```
 
-2. Install the [Vercel CLI](https://vercel.com/docs/cli):
+2. Get your Groq API key from [Groq Console](https://console.groq.com):
 
-   ```bash
-   npm i -g vercel
-   # or
-   yarn global add vercel
-   # or
-   pnpm install -g vercel
+   - Sign up or log in to Groq
+   - Navigate to API Keys section
+   - Create a new API key
+
+3. Create a `.env` file in the root directory:
    ```
 
    Once installed, link your local project to your Vercel project:
